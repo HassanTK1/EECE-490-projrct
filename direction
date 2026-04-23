@@ -1,0 +1,6 @@
+core issue: models like teams use AI and context to correct words long after they have been said:
+hence , word targetting attacks, like bursts or jitters dont work
+
+what we need is to understand the ASR model use, its features and classification
+  we then try  to sway over decision boundaries
+  
